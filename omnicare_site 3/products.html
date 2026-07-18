@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products | Omni Care</title>
+<meta name="description" content="Explore Omni Care's complete range of diagnostic equipment, diabetes care, hospital equipment, respiratory care, PPE and home healthcare products.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ItemList",
+  "name":"Omni Care Product Catalog",
+  "itemListElement":[
+    {"@type":"Product","name":"Doctor Stethoscope","category":"Diagnostic Equipment"},
+    {"@type":"Product","name":"Blood Pressure Monitor","category":"Diagnostic Equipment"},
+    {"@type":"Product","name":"Wheelchair","category":"Hospital Equipment"},
+    {"@type":"Product","name":"Oxygen Concentrator","category":"Respiratory Care"}
+  ]
+}
+</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ============ TOPBAR ============ -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-item"><i class="fa-solid fa-envelope"></i><span class="js-contact-email">info@omnicare.com</span></div>
+    <div class="topbar-right">
+      <div class="topbar-item hide-mobile"><i class="fa-solid fa-clock"></i><span data-i18n="topbar_hours">Sat – Thu, 9:00 AM – 5:00 PM</span></div>
+      <div class="topbar-social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://wa.me/249912463454" class="js-whatsapp-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="assets/logo.png" alt="Omni Care logo">
+    </a>
+    <nav class="nav-menu">
+      <a href="index.html" data-i18n="nav_home">Home</a>
+      <a href="index.html#about" data-i18n="nav_about">About</a>
+      <a href="index.html#services" data-i18n="nav_services">Services</a>
+      <a href="products.html" data-i18n="nav_products">Products</a>
+      <a href="index.html#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-switch js-lang-toggle">
+        <i class="fa-solid fa-globe"></i><span class="lang-switch-label">العربية</span>
+      </button>
+      <a href="index.html#contact" class="btn btn-navy nav-cta" data-i18n="btn_contact">Contact Us</a>
+      <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html" data-i18n="nav_home">Home</a>
+    <a href="index.html#about" data-i18n="nav_about">About</a>
+    <a href="index.html#services" data-i18n="nav_services">Services</a>
+    <a href="products.html" data-i18n="nav_products">Products</a>
+    <a href="index.html#contact" data-i18n="nav_contact">Contact</a>
+    <a href="index.html#contact" class="btn btn-primary btn-block" data-i18n="btn_contact">Contact Us</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero">
+  <div class="container">
+    <div class="eyebrow reveal"><span class="dot"></span> <span data-i18n="products_hero_eyebrow">Product Catalog</span></div>
+    <h1 class="reveal" data-i18n="products_hero_title">Premium Medical Products for Every Healthcare Need</h1>
+    <p class="reveal" data-i18n="products_hero_desc">Explore Omni Care's complete range of diagnostic equipment, hospital supplies, respiratory care devices, protective equipment, and home healthcare solutions.</p>
+  </div>
+</section>
+
+<!-- ============ CATEGORY QUICK NAV ============ -->
+<nav class="cat-nav">
+  <div class="container cat-nav-inner js-cat-nav"></div>
+</nav>
+
+<!-- ============ PRODUCT SECTIONS (rendered by JS) ============ -->
+<div class="js-products-sections"></div>
+
+<!-- ============ CTA STRIP ============ -->
+<section class="cta-strip" id="quote">
+  <div class="container">
+    <h3 data-i18n="contact_title">Contact Us</h3>
+    <p data-i18n="contact_desc">Have a question or need a custom quote for your facility? Our team is ready to assist you.</p>
+    <a href="index.html#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> <span data-i18n="btn_contact">Contact Us</span></a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Omni Care logo">
+        <p data-i18n="footer_desc">Your trusted partner in premium medical supplies, healthcare solutions, and cutting-edge medical equipment.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://wa.me/249912463454" class="js-whatsapp-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <h5 data-i18n="footer_links_title">Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+          <li><a href="index.html#about" data-i18n="nav_about">About</a></li>
+          <li><a href="index.html#services" data-i18n="nav_services">Services</a></li>
+          <li><a href="products.html" data-i18n="nav_products">Products</a></li>
+          <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 data-i18n="footer_products_title">Products</h5>
+        <ul class="footer-links js-footer-products"></ul>
+      </div>
+      <div>
+        <h5 data-i18n="footer_contact_title">Contact Info</h5>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-envelope"></i> <span class="js-contact-email">info@omnicare.com</span></li>
+          <li><i class="fa-solid fa-phone"></i> <span style="direction:ltr">+249 91 246 3454</span></li>
+          <li><i class="fa-solid fa-location-dot"></i> <span data-i18n="contact_address">Khartoum, Hai Al Zohour, Sudan</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer_copyright">© 2026 Omni Care. All rights reserved.</span>
+      <span>Sudan · Egypt · Qatar</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/translations.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
